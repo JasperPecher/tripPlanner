@@ -47,6 +47,14 @@ export const SLOT_HEADINGS: string[] = [
   "Gambling war meine erste Liebe",
   "Einzahlung nur in Rupien gestattet",
   "Viel Glück und viel Segen auf all deinen Wegen",
+  "Ding Dong, das Glück klopft an",
+  "Pecher gehabt ¯\_(ツ)_/¯",
+  "( ͡° ͜ʖ ͡°)╭∩╮",
+  "Kann ja jedem passieren",
+  "Da simmer dabei, dat is priiiima",
+  "Zum Spielen einfach den Nippel durch die Lasche ziehen",
+  "Die Sterne stehen gut",
+  "Der Himmel ist ein Casino",
 ];
 
 /**
