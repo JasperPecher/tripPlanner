@@ -55,6 +55,7 @@ export const SLOT_HEADINGS: string[] = [
   "Zum Spielen einfach den Nippel durch die Lasche ziehen",
   "Die Sterne stehen gut",
   "Der Himmel ist ein Casino",
+  "Tritt ein, bring Geld herein"
 ];
 
 /**
