@@ -383,10 +383,7 @@ export function ExpenseTracker({
     applyCascadePercentages(memberId, rawNewValue);
   };
 
-  const handlePercentageInputChange = (
-    memberId: string,
-    valueStr: string,
-  ) => {
+  const handlePercentageInputChange = (memberId: string, valueStr: string) => {
     const cleanStr = valueStr.replace(/[^0-9]/g, "");
     setPercentageInputs((prev) => ({ ...prev, [memberId]: cleanStr }));
     if (cleanStr !== "") {
@@ -823,7 +820,7 @@ export function ExpenseTracker({
       </div>
 
       {showForm && (
-        <div className="fixed inset-0 z-200 bg-black/60 backdrop-blur-xs flex flex-col sm:items-center justify-end sm:justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-200 bg-black/60 backdrop-blur-xs flex flex-col sm:items-center justify-end sm:justify-center p-0 m-0 sm:p-4">
           <div className="bg-white dark:bg-stone-900 w-full h-[95dvh] sm:h-auto sm:max-h-[90vh] sm:max-w-lg rounded-t-2xl sm:rounded-2xl flex flex-col shadow-2xl overflow-hidden animate-in fade-in sm:zoom-in-95 duration-200">
             {/* Mobile pull indicator */}
             <div className="w-12 h-1 bg-stone-300 dark:bg-stone-700 rounded-full mx-auto mt-2.5 sm:hidden shrink-0" />
